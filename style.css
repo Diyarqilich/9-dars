@@ -1,0 +1,102 @@
+.kattadiv{
+    display: flex;
+    gap: 30px;
+    background-color: black;
+    width:1520px ;
+    height:50px ;
+}
+header{
+    display: flex;
+}
+
+.mini1{
+    display: flex;
+    gap: 1100px;
+    align-items: center;
+}
+
+.mini3{
+    display: flex
+    
+    
+}
+
+.m1{
+    display: flex;
+    align-items: center;
+    padding-right: 30px;
+}
+
+p{
+    color: white;
+}
+
+b{
+    font-size: small;
+}
+
+.m2{
+    padding-top: 18px;
+    background-color: #F1A900;
+}
+
+
+.kattadiv2{
+    background-color: #222222;
+    width:1520px ;
+    height:45px ;
+    display: flex;
+    gap: 200px;
+    justify-content: center;
+}
+
+.kattadiv3{
+    background-image: url(026b441a88dfc0194633755f033f7f553dfded55.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width:1520px ;
+    height:700px ;
+    justify-content: center;
+}
+
+
+.b100{
+    background-color: #F1A900;
+    color:black;
+    font-size: xx-large;
+}
+.b200{
+    background-color: black;
+    color: white;
+    font-size: xx-large;
+}
+.b300{
+    background-color: #f1a9008e;
+    font-size: 90px;
+}
+
+.mal1{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.mal2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 60px;
+}
+
+.bigdiv{
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+}
+
+.yu1{
+    width:1520px ;
+    height:45px ;
+    background-color: black;
+}
